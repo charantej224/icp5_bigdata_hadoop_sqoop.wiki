@@ -1,0 +1,19 @@
+# Problem1:
+Use Sqoop to import and export mySQL Tables to HDFS.
+input: HDFS files and table in SQL database.
+output: SQL tables and HDFS files
+![](https://github.com/charantej224/icp5_bigdata_hadoop_sqoop/blob/master/images/HQL_Execution.JPG)
+# Problem2:  
+Create Hive Tables through HQL Script , Use Sqoop to import and export tables to Relational Databases
+# Problem3:  
+Perform three queries from databases
+Load Stocks Data
+input: stocks.csv
+![](https://github.com/charantej224/icp5_bigdata_hadoop_sqoop/blob/master/images/stock_prices_rdbms_to_hdfs_1.JPG)  
+![](https://github.com/charantej224/icp5_bigdata_hadoop_sqoop/blob/master/images/stock_prices_rdbms_to_hdfs_2.JPG)  
+![](https://github.com/charantej224/icp5_bigdata_hadoop_sqoop/blob/master/images/stock_prices_to_rdbms_1.JPG)  
+![](https://github.com/charantej224/icp5_bigdata_hadoop_sqoop/blob/master/images/stock_prices_to_rdbms_2.JPG)  
+Compute Statistics
+WordCount  
+![](https://github.com/charantej224/icp5_bigdata_hadoop_sqoop/blob/master/images/word_count.JPG)  
+![](https://github.com/charantej224/icp5_bigdata_hadoop_sqoop/blob/master/images/word_count_1.JPG) 
