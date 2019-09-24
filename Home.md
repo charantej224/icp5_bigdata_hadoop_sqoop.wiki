@@ -14,6 +14,7 @@ Create Hive Tables through HQL Script , Use Sqoop to import and export tables to
 Perform three queries from databases
 Load Stocks Data
 input: stocks.csv
+outputs: sql table and HDFS files
 ![](https://github.com/charantej224/icp5_bigdata_hadoop_sqoop/blob/master/images/stock_prices_rdbms_to_hdfs_1.JPG)  
 ![](https://github.com/charantej224/icp5_bigdata_hadoop_sqoop/blob/master/images/stock_prices_rdbms_to_hdfs_2.JPG)  
 ![](https://github.com/charantej224/icp5_bigdata_hadoop_sqoop/blob/master/images/stock_prices_to_rdbms_1.JPG)  
@@ -23,6 +24,7 @@ input: stocks.csv
 Compute Statistics
 ![](https://github.com/charantej224/icp5_bigdata_hadoop_sqoop/blob/master/images/compute_statistics_hive.JPG)  
 WordCount  
+Considered the shakespeare.txt to handle the word count with HIVE. 
 ![](https://github.com/charantej224/icp5_bigdata_hadoop_sqoop/blob/master/images/word_count.JPG)  
 ![](https://github.com/charantej224/icp5_bigdata_hadoop_sqoop/blob/master/images/word_count_1.JPG) 
 Pattern Matching:
