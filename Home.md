@@ -13,7 +13,13 @@ input: stocks.csv
 ![](https://github.com/charantej224/icp5_bigdata_hadoop_sqoop/blob/master/images/stock_prices_rdbms_to_hdfs_2.JPG)  
 ![](https://github.com/charantej224/icp5_bigdata_hadoop_sqoop/blob/master/images/stock_prices_to_rdbms_1.JPG)  
 ![](https://github.com/charantej224/icp5_bigdata_hadoop_sqoop/blob/master/images/stock_prices_to_rdbms_2.JPG)  
+![](https://github.com/charantej224/icp5_bigdata_hadoop_sqoop/blob/master/images/Hive-stocks.JPG)  
+![](https://github.com/charantej224/icp5_bigdata_hadoop_sqoop/blob/master/images/stocks_sql.JPG)
 Compute Statistics
+![](https://github.com/charantej224/icp5_bigdata_hadoop_sqoop/blob/master/images/compute_statistics_hive.JPG)  
 WordCount  
 ![](https://github.com/charantej224/icp5_bigdata_hadoop_sqoop/blob/master/images/word_count.JPG)  
 ![](https://github.com/charantej224/icp5_bigdata_hadoop_sqoop/blob/master/images/word_count_1.JPG) 
+Pattern Matching:
+![](https://github.com/charantej224/icp5_bigdata_hadoop_sqoop/blob/master/images/Pattern_matching_0.JPG)  
+![](https://github.com/charantej224/icp5_bigdata_hadoop_sqoop/blob/master/images/Pattern_matching.JPG)  
